@@ -21,6 +21,11 @@ Interface when player loses
 # Changelog
 All important changes done to the source code will be documented here.
 
+## 1 May 2020
+### Added
+* Added main menu
+* Added difficulty system
+
 ## 23 April 2020
 ### Added
 * Scoreboard at the top of the program, when the program starts running
@@ -35,10 +40,6 @@ All important changes done to the source code will be documented here.
 * Initial obstacles to spawn randomly.
 * Length of the snake to 3 "*".
 
-## 1 May 2020
-### Added
-* Added main menu
-* Added difficulty system
 
 ## 22 April 2020
 ### Changed
