@@ -26,6 +26,13 @@ All important changes done to the source code will be documented here.
 * Added main menu
 * Added difficulty system
 
+## 28 April 2020
+### Added
+* Input output of player name
+* Read and update the score history
+### Changed
+* Fix bugs on scoreboard
+
 ## 23 April 2020
 ### Added
 * Scoreboard at the top of the program, when the program starts running
